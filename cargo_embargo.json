@@ -1,4 +1,3 @@
 {
-    "run_cargo": false,
-    "tests": true
+  "run_cargo": false
 }
