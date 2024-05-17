@@ -7,14 +7,14 @@ third_party {
   }
   identifier {
     type: "Archive"
-    value: "https://static.crates.io/crates/uniffi_meta/uniffi_meta-0.26.1.crate"
+    value: "https://static.crates.io/crates/uniffi_meta/uniffi_meta-0.27.1.crate"
     primary_source: true
   }
-  version: "0.26.1"
+  version: "0.27.1"
   license_type: RECIPROCAL
   last_upgrade_date {
     year: 2024
-    month: 3
-    day: 21
+    month: 5
+    day: 6
   }
 }
